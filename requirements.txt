@@ -24,7 +24,7 @@ sqlalchemy==2.0.30
 
 # Security tooling
 PyJWT==2.12.0
-cryptography==46.0.7
+cryptography==48.0.1
 
 # Reporting
 jinja2==3.1.6
